@@ -1,0 +1,39 @@
+﻿Unreal Blueprint Migration Manifest
+Generated: 2026-12-11 16:04:46
+Source Content: F:\Unreal Projects\我的项目 5.8\我的项目2\Content
+
+Full set on X: X:\MyProject2_Blueprints_Full  (85 uasset files)
+H drive (FAT, 49.78 MB): H:\MyProject2_Blueprints (66 uasset files, full 19 blueprints + 47 deps)
+
+== Files NOT on H drive (available on X) ==
+Characters\Mannequins\Anims\Unarmed\BS_Idle_Walk_Run.uasset
+Characters\Mannequins\Anims\Unarmed\Jog\MF_Unarmed_Jog_Bwd.uasset
+Characters\Mannequins\Anims\Unarmed\Jog\MF_Unarmed_Jog_Fwd_Left.uasset
+Characters\Mannequins\Anims\Unarmed\Jog\MF_Unarmed_Jog_Left.uasset
+Characters\Mannequins\Anims\Unarmed\Jump\MM_Fall_Loop.uasset
+Characters\Mannequins\Anims\Unarmed\Jump\MM_Land.uasset
+Characters\Mannequins\Anims\Unarmed\MM_Idle.uasset
+Characters\Mannequins\Anims\Unarmed\Walk\MF_Unarmed_Walk_Bwd_Right.uasset
+Characters\Mannequins\Anims\Unarmed\Walk\MF_Unarmed_Walk_Left.uasset
+Characters\Mannequins\Anims\Unarmed\Walk\MF_Unarmed_Walk_Right.uasset
+Characters\Mannequins\Materials\Manny\MI_Manny_01_New.uasset
+Characters\Mannequins\Materials\Manny\MI_Manny_02_New.uasset
+Characters\Mannequins\Materials\Quinn\MI_Quinn_01.uasset
+Characters\Mannequins\Meshes\SKM_Quinn_Simple.uasset
+Characters\Mannequins\Textures\Manny\T_Manny_02_BN.uasset
+Characters\Mannequins\Textures\Manny\T_Manny_02_D.uasset
+Characters\Mannequins\Textures\Manny\T_Manny_02_MRA.uasset
+Characters\Mannequins\Textures\Quinn\T_Quinn_02_D.uasset
+Characters\Mannequins\Textures\Quinn\T_Quinn_02_N.uasset
+
+== Referenced paths NOT present in source project (historical/external refs) ==
+/Game/DemoTemplate/_Core/MI_Intro_Colorway
+/Game/Developers/Jeremie/MetaHuman/FootRoll/FootRoll_A
+/Game/Developers/Jeremie/MetaHuman/IKSpine/IKSpine_A_003
+/Game/Developers/Jeremie/MetaHuman/MetaHuman_ControlRig_Functions
+/Game/FirstPerson/Blueprints/Door
+/Game/FirstPerson/Blueprints/Door/BP_DoorFrame
+/Game/LevelPrototyping/Door/BP_DoorFrame
+/Game/LevelPrototyping/Meshes
+/Game/Template
+/Game/Variants/Shooter/Blueprints/Target/PadFX
